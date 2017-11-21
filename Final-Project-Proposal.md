@@ -1,4 +1,4 @@
-_Brief description of the concept and experience_ . 
+_Brief description of the concept and experience_  
 
 The user watches a brief animation of a city street at night that stops on a building. The windows are illuminated to reveal different scenes (still images, but provocative enough to cause curiosity). The user will either click on a window of their choice or the animation will end in a hallway with numbered apartment buildings and from there they will click to enter an apartment. After clicking through about 3-4 different apartments (which will all play out a little melodrama via animation and sound), the user will click a final door and their webcam will activate, revealing the user within their own home/space/etc. The webcam will last for a few seconds and then the program will restart. 
 
